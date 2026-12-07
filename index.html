@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pranay Tirpude — Digital Lab</title>
+<meta name="description" content="Pranay Tirpude — BCA Student, Software Developer. Portfolio and digital lab.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= LOADER ================= -->
+<div id="loader" class="loader">
+  <div class="loader-inner">
+    <div class="loader-tag">INITIALIZING PRANAY.DEV</div>
+    <div class="loader-bar-track">
+      <div class="loader-bar-fill" id="loaderFill"></div>
+    </div>
+    <div class="loader-pct" id="loaderPct">00%</div>
+    <div class="loader-log" id="loaderLog">
+      <div class="loader-log-line">&gt; booting kernel...</div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= CUSTOM CURSOR ================= -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"><span id="cursorLabel"></span></div>
+
+<!-- ================= SCROLL PROGRESS ================= -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ================= BACKGROUND CANVAS ================= -->
+<canvas id="bgCanvas"></canvas>
+
+<!-- ================= NAV ================= -->
+<nav class="nav" id="siteNav">
+  <div class="nav-brand">PRANAY<span class="nav-brand-dim">.DEV</span></div>
+  <button class="nav-burger" id="navBurger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home" class="nav-link active" data-nav>HOME</a></li>
+    <li><a href="#about" class="nav-link" data-nav>ABOUT</a></li>
+    <li><a href="#work" class="nav-link" data-nav>WORK</a></li>
+    <li><a href="#skills" class="nav-link" data-nav>SKILLS</a></li>
+    <li><a href="#journey" class="nav-link" data-nav>JOURNEY</a></li>
+    <li><a href="#contact" class="nav-link" data-nav>CONTACT</a></li>
+  </ul>
+  <div class="nav-hint">CTRL+K</div>
+</nav>
+
+<main id="main">
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <div class="hero-grid">
+    <div class="hero-left">
+      <div class="eyebrow reveal-line"><span class="dot-live"></span> AVAILABLE FOR OPPORTUNITIES</div>
+      <h1 class="hero-name">
+        <span class="reveal-word">PRANAY</span>
+        <span class="reveal-word">TIRPUDE</span>
+      </h1>
+      <div class="hero-role reveal-line">BCA STUDENT&nbsp;/&nbsp;SOFTWARE DEVELOPER&nbsp;/&nbsp;BUILDER</div>
+      <p class="hero-desc reveal-line">
+        First-year BCA student at S. B. Jain Institute of Technology, Management &amp; Research, Nagpur —
+        currently building real projects, writing scripts that solve small annoyances, and learning
+        one commit at a time.
+      </p>
+      <div class="hero-cta reveal-line">
+        <a href="#work" class="btn btn-primary magnetic" data-cursor="VIEW →">EXPLORE MY WORK</a>
+        <a href="#resume" class="btn btn-ghost magnetic" data-cursor="OPEN →">DOWNLOAD RESUME</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="terminal-card float-slow">
+        <div class="terminal-bar">
+          <span class="tdot r"></span><span class="tdot y"></span><span class="tdot g"></span>
+          <span class="terminal-title">pranay@dev:~</span>
+        </div>
+        <div class="terminal-body" id="heroTerminal">
+          <div class="tline">$ whoami</div>
+        </div>
+        <div class="terminal-status"><span class="status-pulse"></span> STATUS: ONLINE</div>
+      </div>
+
+      <div class="orbit-chip chip-1 float-slow">HTML</div>
+      <div class="orbit-chip chip-2 float-med">CSS</div>
+      <div class="orbit-chip chip-3 float-fast">JS</div>
+      <div class="orbit-chip chip-4 float-med">C++</div>
+      <div class="orbit-chip chip-5 float-slow">JAVA</div>
+      <div class="orbit-chip chip-6 float-fast">GIT</div>
+    </div>
+  </div>
+
+  <div class="scroll-cue">
+    <span>SCROLL</span>
+    <div class="scroll-cue-line"></div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="section" id="about">
+  <div class="section-label"><span class="section-num">01</span> / ABOUT</div>
+  <div class="about-grid">
+    <div class="about-num">
+      <span class="big-num">01</span>
+      <span class="big-num-label">WHO AM I?</span>
+    </div>
+    <div class="about-content">
+      <p class="about-text reveal-up">
+        I'm a first-year BCA student who'd rather ship a small, working thing than talk about a big
+        idea. I picked up Python and C/C++ first, then pulled Java, HTML/CSS and JavaScript into the
+        mix so I could take a project from a script on my machine to something anyone can open in a
+        browser. AquaGo and CommonIntern are the two proofs I point to — the rest is coursework in
+        data structures, algorithms, databases and machine learning, plus a lot of late nights on
+        Stack Overflow.
+      </p>
+      <div class="keyword-row" id="keywordRow">
+        <span class="keyword">BUILD</span>
+        <span class="keyword">LEARN</span>
+        <span class="keyword">EXPLORE</span>
+        <span class="keyword">SOLVE</span>
+        <span class="keyword">CREATE</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CURRENTLY BUILDING ================= -->
+<section class="section" id="building">
+  <div class="section-label"><span class="section-num">—</span> CURRENT FOCUS</div>
+  <h2 class="section-title">CURRENTLY BUILDING</h2>
+  <div class="terminal-card wide-terminal">
+    <div class="terminal-bar">
+      <span class="tdot r"></span><span class="tdot y"></span><span class="tdot g"></span>
+      <span class="terminal-title">focus.sh</span>
+    </div>
+    <div class="terminal-body">
+      <div class="tline">&gt; current_focus</div>
+      <div class="bar-row" data-pct="72">
+        <span class="bar-label">Web Development</span>
+        <span class="bar-track"><span class="bar-fill"></span></span>
+        <span class="bar-pct">72%</span>
+      </div>
+      <div class="bar-row" data-pct="80">
+        <span class="bar-label">Programming (Python / C++)</span>
+        <span class="bar-track"><span class="bar-fill"></span></span>
+        <span class="bar-pct">80%</span>
+      </div>
+      <div class="bar-row" data-pct="45">
+        <span class="bar-label">AI / ML</span>
+        <span class="bar-track"><span class="bar-fill"></span></span>
+        <span class="bar-pct">45%</span>
+      </div>
+      <div class="bar-row" data-pct="78">
+        <span class="bar-label">Problem Solving</span>
+        <span class="bar-track"><span class="bar-fill"></span></span>
+        <span class="bar-pct">78%</span>
+      </div>
+      <div class="tline dim">&gt; status: learning continuously_<span class="blink-cursor">|</span></div>
+    </div>
+  </div>
+  <p class="fig-caption">These are self-rated learning-focus levels, not certifications or professional ratings.</p>
+</section>
+
+<!-- ================= TECH ORBIT ================= -->
+<section class="section" id="skills">
+  <div class="section-label"><span class="section-num">02</span> / STACK</div>
+  <h2 class="section-title">TECHNOLOGY ORBIT</h2>
+  <div class="orbit-wrap" id="orbitWrap">
+    <div class="orbit-center">PRANAY<br>.DEV</div>
+    <div class="orbit-ring ring-1" id="ring1"></div>
+    <div class="orbit-ring ring-2" id="ring2"></div>
+    <div class="orbit-info" id="orbitInfo">
+      <div class="orbit-info-title">HOVER A TECHNOLOGY</div>
+      <div class="orbit-info-body">Explore the stack I use to move from idea to shipped project.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section class="section" id="work">
+  <div class="section-label"><span class="section-num">03</span> / WORK</div>
+  <h2 class="section-title">SELECTED PROJECTS</h2>
+
+  <div class="projects-list">
+
+    <article class="project-card tilt-card" data-project="aquago">
+      <div class="project-num">PROJECT 01</div>
+      <div class="project-main">
+        <h3 class="project-name">AQUAGO</h3>
+        <p class="project-tag">Online Water Delivery Management System</p>
+        <div class="project-tech">
+          <span>React</span><span>TypeScript</span><span>Firebase</span>
+        </div>
+      </div>
+      <div class="project-visual" id="aquaFlow">
+        <div class="flow-node">CUSTOMER</div>
+        <div class="flow-arrow"></div>
+        <div class="flow-node">ORDER</div>
+        <div class="flow-arrow"></div>
+        <div class="flow-node accent">AQUAGO</div>
+        <div class="flow-arrow"></div>
+        <div class="flow-node">SUPPLIER</div>
+        <div class="flow-arrow"></div>
+        <div class="flow-node">DELIVERY</div>
+        <div class="flow-pulse" id="flowPulse"></div>
+      </div>
+      <button class="btn btn-ghost small magnetic" data-cursor="VIEW →">EXPLORE PROJECT</button>
+    </article>
+
+    <article class="project-card tilt-card" data-project="commonintern">
+      <div class="project-num">PROJECT 02</div>
+      <div class="project-main">
+        <h3 class="project-name">COMMONINTERN</h3>
+        <p class="project-tag">Automated job-application script for Glassdoor</p>
+        <div class="project-tech">
+          <span>Python</span><span>BeautifulSoup</span><span>Selenium</span>
+        </div>
+      </div>
+      <div class="project-visual stat-visual">
+        <div class="stat-item"><span class="stat-num" data-count="500">0</span><span class="stat-label">GitHub Stars</span></div>
+        <div class="stat-item"><span class="stat-num-text">Hackaday</span><span class="stat-label">Featured</span></div>
+        <div class="stat-item"><span class="stat-num-text">r/python</span><span class="stat-label">Front Page</span></div>
+      </div>
+      <button class="btn btn-ghost small magnetic" data-cursor="VIEW →">EXPLORE PROJECT</button>
+    </article>
+
+  </div>
+</section>
+
+<!-- ================= PROJECT MODAL ================= -->
+<div class="modal-overlay" id="projectModalOverlay">
+  <div class="modal-panel" id="projectModalPanel" role="dialog" aria-modal="true">
+    <button class="modal-close" id="projectModalClose" aria-label="Close">ESC ✕</button>
+    <div id="projectModalBody"></div>
+  </div>
+</div>
+
+<!-- ================= JOURNEY ================= -->
+<section class="section" id="journey">
+  <div class="section-label"><span class="section-num">04</span> / JOURNEY</div>
+  <h2 class="section-title">MY JOURNEY</h2>
+  <div class="timeline-track" id="timelineTrack">
+    <div class="timeline-line"></div>
+    <div class="timeline-item" data-reveal>
+      <div class="timeline-dot"></div>
+      <div class="timeline-year">SEP 2025</div>
+      <div class="timeline-body">
+        <h4>Started BCA</h4>
+        <p>Enrolled at S. B. Jain Institute of Technology, Management &amp; Research, Nagpur.</p>
+      </div>
+    </div>
+    <div class="timeline-item" data-reveal>
+      <div class="timeline-dot"></div>
+      <div class="timeline-year">OCT 2025</div>
+      <div class="timeline-body">
+        <h4>Google Student Ambassador — LUNARC</h4>
+        <p>Earned a Certificate of Participation for LUNARC, organized by GSA Varun Bhoyar at SB Jain.</p>
+      </div>
+    </div>
+    <div class="timeline-item" data-reveal>
+      <div class="timeline-dot"></div>
+      <div class="timeline-year">FEB 2026</div>
+      <div class="timeline-body">
+        <h4>Google Ad Manager Certification</h4>
+        <p>Completed "Grow Your Monetization with Google Ad Manager."</p>
+      </div>
+    </div>
+    <div class="timeline-item now" data-reveal>
+      <div class="timeline-dot"></div>
+      <div class="timeline-year">NOW</div>
+      <div class="timeline-body">
+        <h4>Building AquaGo &amp; CommonIntern</h4>
+        <p>Shipping projects and sharpening development skills, one repo at a time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CERTIFICATES ================= -->
+<section class="section" id="certs">
+  <div class="section-label"><span class="section-num">05</span> / CERTIFICATIONS</div>
+  <h2 class="section-title">CERTIFICATION VAULT</h2>
+  <div class="vault-grid">
+    <div class="vault-card" data-cert="gsa">
+      <div class="vault-index">01</div>
+      <div class="vault-org">GOOGLE</div>
+      <h4 class="vault-title">Certificate of Participation — LUNARC</h4>
+      <div class="vault-meta">Google Student Ambassador Program · 13/10/2025</div>
+      <button class="btn btn-ghost small magnetic" data-cursor="VIEW →">VIEW CERTIFICATE</button>
+    </div>
+    <div class="vault-card" data-cert="admanager">
+      <div class="vault-index">02</div>
+      <div class="vault-org">GOOGLE</div>
+      <h4 class="vault-title">Grow Your Monetization with Google Ad Manager</h4>
+      <div class="vault-meta">Completed Feb 10, 2026 · ID 57183174068199</div>
+      <button class="btn btn-ghost small magnetic" data-cursor="VIEW →">VIEW CERTIFICATE</button>
+    </div>
+  </div>
+</section>
+
+<div class="modal-overlay" id="certModalOverlay">
+  <div class="modal-panel cert-panel" id="certModalPanel" role="dialog" aria-modal="true">
+    <button class="modal-close" id="certModalClose" aria-label="Close">ESC ✕</button>
+    <img id="certModalImg" src="" alt="Certificate">
+    <div class="cert-actions">
+      <a id="certDownload" class="btn btn-ghost small" download>DOWNLOAD</a>
+    </div>
+  </div>
+</div>
+
+<!-- ================= RESUME ================= -->
+<section class="section" id="resume">
+  <div class="section-label"><span class="section-num">—</span> RESUME</div>
+  <div class="terminal-card wide-terminal">
+    <div class="terminal-bar">
+      <span class="tdot r"></span><span class="tdot y"></span><span class="tdot g"></span>
+      <span class="terminal-title">resume.sh</span>
+    </div>
+    <div class="terminal-body">
+      <div class="tline">$ open resume.pdf</div>
+      <div class="tline dim">&gt; Resume found ✓</div>
+      <div class="tline dim">&gt; File: assets/resume.pdf</div>
+      <div class="tline dim">&gt; Status: ready</div>
+      <div class="resume-actions">
+        <a href="assets/resume.pdf" target="_blank" rel="noopener" class="btn btn-primary small magnetic" data-cursor="OPEN →">VIEW RESUME</a>
+        <a href="assets/resume.pdf" download class="btn btn-ghost small magnetic" data-cursor="↓">DOWNLOAD</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section" id="contact">
+  <div class="section-label"><span class="section-num">06</span> / CONTACT</div>
+  <h2 class="section-title">LET'S CONNECT</h2>
+  <div class="terminal-card wide-terminal contact-terminal">
+    <div class="terminal-bar">
+      <span class="tdot r"></span><span class="tdot y"></span><span class="tdot g"></span>
+      <span class="terminal-title">contact.sh</span>
+    </div>
+    <div class="terminal-body">
+      <div class="tline">&gt; establish_connection()</div>
+      <form id="contactForm" class="term-form">
+        <label>Name:
+          <input type="text" name="name" required placeholder="_">
+        </label>
+        <label>Email:
+          <input type="email" name="email" required placeholder="_">
+        </label>
+        <label>Message:
+          <textarea name="message" required placeholder="_" rows="3"></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary magnetic" data-cursor="SEND →">SEND TRANSMISSION</button>
+      </form>
+      <div class="term-response" id="termResponse"></div>
+    </div>
+  </div>
+
+  <div class="contact-direct">
+    <a href="mailto:pranaytirpude317@email.com" class="contact-line magnetic">pranaytirpude317@email.com</a>
+    <span class="contact-line">Nagpur, Maharashtra, India</span>
+  </div>
+</section>
+
+<footer class="footer">
+  <span>© 2026 Pranay Tirpude — built from scratch, one commit at a time.</span>
+  <span class="footer-hint">Press CTRL+K</span>
+</footer>
+
+</main>
+
+<!-- ================= COMMAND PALETTE ================= -->
+<div class="cmd-overlay" id="cmdOverlay">
+  <div class="cmd-panel">
+    <div class="cmd-header">PRANAY COMMAND CENTER</div>
+    <input type="text" id="cmdInput" class="cmd-input" placeholder="Type a command..." autocomplete="off">
+    <ul class="cmd-list" id="cmdList">
+      <li data-target="#home">Go Home</li>
+      <li data-target="#work">View Projects</li>
+      <li data-target="#skills">View Skills</li>
+      <li data-href="assets/resume.pdf">Open Resume</li>
+      <li data-target="#contact">Contact Pranay</li>
+    </ul>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
